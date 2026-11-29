@@ -1,10 +1,5 @@
-Kaggle Playground S6E11 - Predicting Credit Card Fraud
-Best confirmed public submission: VS Code reproduction of submission_trial_three_seed_blend50_100.csv
-Public ROC AUC: 0.95020 (Kaggle screenshot, 2026-11-29)
-Previous Kaggle run with the same filename: 0.95016 Public ROC AUC.
-Method: XGBoost numeric target encoding, 5-fold CV, seeds 42/2026/314159,
-        target-encoder smooth 50/100, equal probability averaging.
-OOF ROC AUC in the previous Kaggle experiment: approximately 0.949594.
-OOF ROC AUC in the completed local reproduction: 0.949577081.
-Status: all 30 local checkpoints completed; local CSV created and submitted.
-        Private score is not confirmed.
+1st submit (0.91692): using LightGBM baseline
+2nd submit (0.91654): using XGBoost (ensemble but still choose XGBoost due to better PR-AUC)
+3rd submit (0.91939): using 5-fold ensemble, each fold uses LightGBM and XGBoost, taking average (58% LGB, 42% XGB)
+4th submit (0.94470): re-feature, using 32 features in 5 categories, ensemble with 0.47 LGB and 0.53 XGB, after that taking average of 5 OOF prediction
+5th submit (0.94492): change the parameter of optuna, then model change feature to raw-core, ensemble with 0.7 LGB
