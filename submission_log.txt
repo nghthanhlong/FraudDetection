@@ -3,4 +3,3 @@
 3rd submit (0.91939): using 5-fold ensemble, each fold uses LightGBM and XGBoost, taking average (58% LGB, 42% XGB)
 4th submit (0.94470): re-feature, using 32 features in 5 categories, ensemble with 0.47 LGB and 0.53 XGB, after that taking average of 5 OOF prediction
 5th submit (0.94492): change the parameter of optuna, then model change feature to raw-core, ensemble with 0.7 LGB
-6th submit (0.95020): using XGBoost with numeric target encoding, 5-fold CV, 3 seeds (42/2026/314159) and 2 smoothing values (50/100); average predictions from 30 models
