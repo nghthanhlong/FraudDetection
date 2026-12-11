@@ -1,0 +1,8 @@
+{
+  "selected_model": "LightGBM",
+  "target_precision": 0.8,
+  "validation_chosen_threshold": 0.609029182030432,
+  "holdout_roc_auc": 0.9490316063702294,
+  "holdout_average_precision": 0.5146834976825221,
+  "holdout_has_been_used_in_earlier_experiments": true
+}

@@ -12,3 +12,4 @@ joblib
 xgboost>=2.0.0
 lightgbm>=4.0.0,<5.0.0
 optuna==4.5.0
+shap>=0.54,<1.0

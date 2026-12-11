@@ -1,0 +1,19 @@
+{
+  "objective": "binary",
+  "random_state": 31415,
+  "n_jobs": 4,
+  "verbosity": -1,
+  "subsample_freq": 1,
+  "metric": "auc",
+  "device_type": "cpu",
+  "max_depth": 2,
+  "num_leaves": 3,
+  "min_child_samples": 156,
+  "learning_rate": 0.07201827952583387,
+  "subsample": 0.8804991063999347,
+  "colsample_bytree": 0.7605778157396416,
+  "reg_alpha": 0.00024033845584186929,
+  "reg_lambda": 3.4852321074699244,
+  "scale_pos_weight": 1.0723411008828565,
+  "n_estimators": 1786
+}

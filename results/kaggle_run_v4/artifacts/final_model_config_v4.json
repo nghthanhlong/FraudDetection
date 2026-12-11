@@ -1,0 +1,122 @@
+{
+  "feature_version": "v3",
+  "output_version": "v4",
+  "feature_set": "raw_core",
+  "feature_columns": [
+    "amount_usd",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "merchant_risk_score",
+    "prior_disputes",
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type",
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch"
+  ],
+  "categorical_columns": [
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type"
+  ],
+  "selected_model": "LightGBM",
+  "optimization_metric": "ROC-AUC",
+  "monitoring_metric": "AP",
+  "cv_strategy": "stratified",
+  "n_splits": 5,
+  "random_state": 31415,
+  "lightgbm_params": {
+    "objective": "binary",
+    "random_state": 31415,
+    "n_jobs": 4,
+    "verbosity": -1,
+    "subsample_freq": 1,
+    "metric": "auc",
+    "device_type": "cpu",
+    "max_depth": 2,
+    "num_leaves": 3,
+    "min_child_samples": 156,
+    "learning_rate": 0.07201827952583387,
+    "subsample": 0.8804991063999347,
+    "colsample_bytree": 0.7605778157396416,
+    "reg_alpha": 0.00024033845584186929,
+    "reg_lambda": 3.4852321074699244,
+    "scale_pos_weight": 1.0723411008828565,
+    "n_estimators": 1786
+  },
+  "xgboost_params": {
+    "objective": "binary:logistic",
+    "tree_method": "hist",
+    "device": "cuda:0",
+    "enable_categorical": true,
+    "eval_metric": "auc",
+    "random_state": 31415,
+    "n_jobs": 4,
+    "verbosity": 0,
+    "max_depth": 2,
+    "min_child_weight": 2.111482552788456,
+    "gamma": 0.12120952198984745,
+    "learning_rate": 0.04870935869519947,
+    "subsample": 0.8439762104504575,
+    "colsample_bytree": 0.7357090932437176,
+    "reg_alpha": 0.14130507652736932,
+    "reg_lambda": 1.428207901068002,
+    "scale_pos_weight": 2.157808176713932,
+    "n_estimators": 1701
+  },
+  "ensemble_weights": {
+    "lightgbm": 0.78,
+    "xgboost": 0.21999999999999997
+  },
+  "validation_results": {
+    "lightgbm": {
+      "AP": 0.4967723549942083,
+      "ROC-AUC": 0.9426731406629608,
+      "Brier": 0.011045574492697694
+    },
+    "xgboost": {
+      "AP": 0.4946398212369795,
+      "ROC-AUC": 0.942190129856801,
+      "Brier": 0.011887441015000567
+    },
+    "ensemble": {
+      "AP": 0.49697541362308006,
+      "ROC-AUC": 0.9426685203743179,
+      "Brier": 0.011099586255117286
+    }
+  },
+  "oof_results": {
+    "lightgbm": {
+      "AP": 0.5052217495187752,
+      "ROC-AUC": 0.9457485042293177,
+      "Brier": 0.011179617015842748
+    },
+    "xgboost": {
+      "AP": 0.5035656844833198,
+      "ROC-AUC": 0.9455628818572177,
+      "Brier": 0.012015033556137956
+    },
+    "ensemble": {
+      "AP": 0.5056095937438729,
+      "ROC-AUC": 0.9458331524053543,
+      "Brier": 0.011231568172804716
+    },
+    "selected_score": 0.9457485042293177
+  },
+  "allow_ai_flag": false
+}

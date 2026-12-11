@@ -3,10 +3,10 @@ data/
 
 # Submission outputs
 submission/
-submissions/
+/submissions/
 
 # Trained model artifacts
-artifacts/
+/artifacts/
 *.pkl
 *.joblib
 *.cbm

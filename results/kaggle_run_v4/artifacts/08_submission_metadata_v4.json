@@ -1,0 +1,18 @@
+{
+  "feature_version": "v3",
+  "output_version": "v4",
+  "feature_set": "raw_core",
+  "selected_model": "LightGBM",
+  "train_rows": 699960,
+  "test_rows": 299984,
+  "submission": "submission_v4_raw_core_20261211_005705_482224.csv",
+  "prediction_min": 2.0147760111739015e-07,
+  "prediction_max": 0.9993419581719147,
+  "n_splits": 5,
+  "actual_xgb_device": "cpu",
+  "pooled_oof": {
+    "ROC-AUC": 0.9460642740819446,
+    "AP": 0.5072216179649438,
+    "Brier": 0.011061171624087556
+  }
+}

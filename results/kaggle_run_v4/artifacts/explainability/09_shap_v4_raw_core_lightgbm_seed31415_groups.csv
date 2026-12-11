@@ -1,0 +1,4 @@
+group,features,n_features,mean_abs_group_shap_raw_margin
+raw_numeric,"amount_usd, hours_since_last_txn, txn_count_last_24h, distance_from_home_km, card_age_months, customer_age, account_balance_usd, cvv_retry_count, velocity_score, time_of_day_hour, day_of_week, merchant_risk_score, prior_disputes",13,1.417952567891045
+core_boolean,"is_foreign_transaction, is_new_merchant, used_vpn, ip_country_mismatch, billing_shipping_mismatch",5,0.5415757050921688
+raw_categorical,"merchant_category, card_type, auth_method, channel, device_type",5,0.47936524669327696

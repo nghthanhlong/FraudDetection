@@ -1,0 +1,5 @@
+removed_group,removed_features,n_features,roc_auc,average_precision,delta_roc_auc,delta_average_precision
+baseline,,23,0.9457485042293177,0.5052217495187752,0.0,0.0
+raw_numeric,"amount_usd, hours_since_last_txn, txn_count_last_24h, distance_from_home_km, card_age_months, customer_age, account_balance_usd, cvv_retry_count, velocity_score, time_of_day_hour, day_of_week, merchant_risk_score, prior_disputes",10,0.8526830479921433,0.2321990613353537,-0.09306545623717433,-0.27302268818342146
+raw_categorical,"merchant_category, card_type, auth_method, channel, device_type",18,0.9320408623811948,0.4426022978398658,-0.013707641848122898,-0.06261945167890937
+core_boolean,"is_foreign_transaction, is_new_merchant, used_vpn, ip_country_mismatch, billing_shipping_mismatch",18,0.9151840395458081,0.3567775758067002,-0.030564464683509596,-0.14844417371207497

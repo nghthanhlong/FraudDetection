@@ -1,0 +1,20 @@
+{
+  "objective": "binary:logistic",
+  "tree_method": "hist",
+  "device": "cuda:0",
+  "enable_categorical": true,
+  "eval_metric": "auc",
+  "random_state": 31415,
+  "n_jobs": 4,
+  "verbosity": 0,
+  "max_depth": 2,
+  "min_child_weight": 2.111482552788456,
+  "gamma": 0.12120952198984745,
+  "learning_rate": 0.04870935869519947,
+  "subsample": 0.8439762104504575,
+  "colsample_bytree": 0.7357090932437176,
+  "reg_alpha": 0.14130507652736932,
+  "reg_lambda": 1.428207901068002,
+  "scale_pos_weight": 2.157808176713932,
+  "n_estimators": 1701
+}

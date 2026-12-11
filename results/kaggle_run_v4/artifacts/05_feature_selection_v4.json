@@ -1,0 +1,47 @@
+{
+  "feature_version": "v3",
+  "output_version": "v4",
+  "feature_set": "raw_core",
+  "feature_columns": [
+    "amount_usd",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "merchant_risk_score",
+    "prior_disputes",
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type",
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch"
+  ],
+  "primary_metric": "ROC-AUC",
+  "secondary_metric": "AP",
+  "n_splits": 5,
+  "random_state": 31415,
+  "allow_ai_flag": false,
+  "blend_alpha": 0.43,
+  "blend_alpha_selection_method": "per_feature_set_optimized_on_pooled_oof",
+  "blend_alpha_fixed_ablation_reference": 0.58,
+  "development_rows": 489971,
+  "pooled_oof_scores": {
+    "ROC-AUC": 0.9452009066836979,
+    "AP": 0.5015516688892837
+  },
+  "mean_cv_scores": {
+    "ROC-AUC": 0.945227128218464,
+    "AP": 0.5017377657442152
+  }
+}
